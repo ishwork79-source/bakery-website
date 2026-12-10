@@ -514,18 +514,15 @@ const menuCards = [
     {
         id: 'brownie',
         name: 'Brownie',
-        // 📸 IMAGE: No image for category card, using emoji
         image: '🍫',
         description: 'Fudgy, rich, and perfectly baked brownies',
-        // Reference to detailed items
         items: brownieItems,
-        // Type determines how items are displayed in popup
-        type: 'normal' // normal, shake, bowl, waffle, mini-cake, cookie-tin, extra
+        type: 'normal'
     },
     {
         id: 'shakes',
         name: 'Shakes',
-        image: 'images/shakes/cold%20coco.png',
+        image: '🥤',
         description: 'Refreshing and creamy shakes',
         items: shakeItems,
         type: 'shake'
@@ -533,9 +530,7 @@ const menuCards = [
     {
         id: 'bowl',
         name: 'Bowl',
-        // 📸 IMAGE: Category card image
-        // ⚠️ TODO: Replace with your category image
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: '🍨',
         description: 'Delicious bowls with two sizes (S/L)',
         items: bowlItems,
         type: 'bowl'
@@ -543,9 +538,7 @@ const menuCards = [
     {
         id: 'waffles',
         name: 'Waffles',
-        // 📸 IMAGE: Category card image
-        // ⚠️ TODO: Replace with your category image
-        image: 'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400',
+        image: '🧇',
         description: 'Crispy waffles with single/sandwich serve',
         items: waffleItems,
         type: 'waffle'
@@ -553,7 +546,6 @@ const menuCards = [
     {
         id: 'mini-cakes',
         name: 'Mini Cakes',
-        // 📸 IMAGE: No image for category card, using emoji
         image: '🧁',
         description: 'Bite-sized cakes for every occasion',
         items: miniCakeItems,
@@ -562,27 +554,21 @@ const menuCards = [
     {
         id: 'cookie-tin',
         name: 'Cookie Tin',
-        // 📸 IMAGE: Category card image
-        // ⚠️ TODO: Replace with your category image
-        image: 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400',
+        image: '🍪',
         description: 'Premium cookies with size & dark% options',
-        items: null, // Special handling for cookie tin
+        items: null,
         type: 'cookie-tin',
-        // Special data for cookie tin
         cookieData: cookieTinData
     },
     {
         id: 'extra',
         name: 'Extra Varieties',
-        // 📸 IMAGE: Category card image
-        // ⚠️ TODO: Replace with your category image
         image: '🎁',
         description: 'Special dessert varieties',
         items: extraVarietyItems,
         type: 'normal'
     }
 ];
-
 
 // ============================================================
 // 🏷️ SPECIALITY DATA - Keep as is
