@@ -75,6 +75,7 @@ body {
     font-weight: 700;
     background: linear-gradient(135deg, #E87896, #D45A7A);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
     letter-spacing: -0.5px;
     position: relative;
@@ -339,6 +340,7 @@ body {
 .home-title span {
     background: linear-gradient(135deg, #E87896, #F0A0B8);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 

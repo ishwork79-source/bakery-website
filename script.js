@@ -141,7 +141,7 @@ const bowlItems = [
         largePrice: 180,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/1 dark.png',
         description: 'Rich dark chocolate bowl'
     },
     {
@@ -151,7 +151,7 @@ const bowlItems = [
         largePrice: 210,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/2 double.png',
         description: 'Double chocolate bowl'
     },
     {
@@ -161,7 +161,7 @@ const bowlItems = [
         largePrice: 210,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/3 tripple.jpeg',
         description: 'Triple chocolate bowl'
     },
     {
@@ -171,8 +171,8 @@ const bowlItems = [
         largePrice: 280,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
-        description: 'Nutella hazelnut bowl'
+        image: 'images/bowl/4 nutella.jpeg',
+        description: 'Nutella bowl'
     },
     {
         id: 'bowl-5',
@@ -181,7 +181,7 @@ const bowlItems = [
         largePrice: 210,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/5 oreo.png',
         description: 'Oreo cookie bowl'
     },
     {
@@ -191,7 +191,7 @@ const bowlItems = [
         largePrice: 290,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/6 biscoff.png',
         description: 'Biscoff cookie butter bowl'
     },
     {
@@ -201,7 +201,7 @@ const bowlItems = [
         largePrice: 210,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/7 kitkat.png',
         description: 'Kit Kat chocolate bowl'
     },
     {
@@ -211,7 +211,7 @@ const bowlItems = [
         largePrice: 250,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/8 strawberry.png',
         description: 'Strawberry delight bowl'
     },
     {
@@ -221,7 +221,7 @@ const bowlItems = [
         largePrice: 280,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/9 mango.png',
         description: 'Mango tropical bowl'
     },
     {
@@ -231,7 +231,7 @@ const bowlItems = [
         largePrice: 280,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/10 kunafa.png',
         description: 'Kunafa middle eastern bowl'
     },
     {
@@ -241,7 +241,7 @@ const bowlItems = [
         largePrice: 290,
         // 📸 IMAGE: Update with your actual image path
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400',
+        image: 'images/bowl/11 blueberry.jpeg',
         description: 'Blueberry burst bowl'
     }
 ];
@@ -260,7 +260,7 @@ const waffleItems = [
         sandwichPrice: 130,
         // 📸 IMAGE: Has image available
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400',
+        image: 'images/waffle/dark.png',
         description: 'Dark chocolate waffle'
     },
     {
@@ -270,7 +270,7 @@ const waffleItems = [
         sandwichPrice: 140,
         // 📸 IMAGE: Has image available
         // ⚠️ TODO: Replace with your image URL
-        image: 'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400',
+        image: 'images/waffle/milk.png',
         description: 'Milk chocolate waffle'
     },
     {
